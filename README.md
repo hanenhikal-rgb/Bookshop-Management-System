@@ -1,28 +1,33 @@
+
 # Bookshop Management System
 
-A beginner-friendly C++17 OOP desktop project using Qt 6 Widgets and text files.
+A C++ and Qt-based Bookshop Management System using OOP and file handling.
+
+A beginner-friendly C++17 desktop application built with Qt 6 Widgets and text-file storage.
 
 ## Features
 - Login with Admin and Cashier roles
-- Book inventory: add, edit, delete, search, low-stock highlighting
+- Book inventory: add, edit, delete, search, and low-stock highlighting
 - Customer management
-- Sales cart, checkout, stock update, and receipt text files
+- Sales cart, checkout, stock updates, and receipt generation
 - Daily sales total and best-selling ISBN report
+- Role-based permissions
 - Text-file storage in the `data` folder
 
 ## Default Login
 - Admin: `admin` / `admin123`
 - Cashier: `cashier` / `cashier123`
 
-Change these demo credentials before real use. Passwords are stored as plain text in this educational version.
+**Note:** These are demo credentials for educational purposes. Passwords are stored as plain text in this version.
 
 ## Requirements
 - Qt 6 (Widgets)
 - CMake 3.16 or newer
-- C++17 compiler (Clang is fine)
+- C++17 compiler
 
 ## Build with CMake
-Open a terminal in this project folder:
+
+Open a terminal in the project folder and run:
 
 ```bash
 cmake -S . -B build
@@ -31,8 +36,14 @@ cmake --build build
 
 Run the generated executable from the project root so that the `data` and `receipts` folders are found.
 
+## Project Structure
+- `src/` — C++ source files
+- `include/` — Header files
+- `data/` — Application data files
+- `docs/` — Project report, manual, and screenshots
+- `receipts/` — Generated receipts
+
 ## Notes
 - The project uses pipe-separated text files. Avoid typing the `|` character inside names or titles.
-- `data/books.txt`, `data/customers.txt`, `data/sales.txt`, and `data/users.txt` are created automatically.
-- Receipts are saved in `receipts/`.
-- This is a course-project starter implementation. Review and test the code before submission.
+- Data files are created automatically when needed.
+- This is an educational course project.
