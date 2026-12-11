@@ -1,0 +1,10 @@
+BOOKSHOP RECEIPT
+-------------------------
+Sale ID: 1
+Customer: hanen hikal
+Date: 2026-12-06T23:12:54
+
+The C Programming Language x 2 = 90.00
+
+TOTAL: 90.00
+Thank you!

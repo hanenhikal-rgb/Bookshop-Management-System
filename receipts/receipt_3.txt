@@ -1,0 +1,10 @@
+BOOKSHOP RECEIPT
+-------------------------
+Sale ID: 3
+Customer: hanen hikal
+Date: 2026-12-07T00:10:23
+
+Pride and Prejudice x 2 = 19.98
+
+TOTAL: 19.98
+Thank you!

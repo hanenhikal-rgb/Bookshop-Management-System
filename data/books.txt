@@ -1,0 +1,5 @@
+978-0-13-110362-7|The C Programming Language|K. and R.|Computing|45|10
+978-0-14-143951-8|Pride and Prejudice|J. Austen|Novel|9.99|23
+978-0-06-112008-4|To Kill a Mockingbird|H. Lee|Novel|11.5|2
+978-0-201-63361-0|Design Patterns|E. Gamma et al.|Computing|54.95|7
+978-0-7432-7356-5|The Great Gatsby|F. S. Fitzgerald|Novel|10.25|0

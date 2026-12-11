@@ -1,0 +1,10 @@
+BOOKSHOP RECEIPT
+-------------------------
+Sale ID: 4
+Customer: mohamed ali
+Date: 2026-12-11T22:57:40
+
+To Kill a Mockingbird x 1 = 11.50
+
+TOTAL: 11.50
+Thank you!
